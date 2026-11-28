@@ -1,0 +1,9 @@
+type,name,sort_order
+product,Interior Emulsion,0
+product,Exterior Primer,0
+shade,Ivory White,0
+shade,Sky Blue,0
+pack_size,1 L,0
+pack_size,4 L,1
+pack_size,10 L,2
+pack_size,20 L,3

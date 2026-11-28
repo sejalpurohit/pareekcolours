@@ -1,0 +1,45 @@
+:root {
+  /* Brand colors sampled from the Pareek Colours logo. */
+  --color-ink: #5F3085;            /* logo purple: header, sidebar, selected chips, links */
+  --color-ink-2: #75479A;          /* lighter purple: tiles inside the header */
+  --color-on-ink: #FFFFFF;
+  --color-on-ink-muted: #E4D8EE;
+  --color-accent: #C91868;         /* deep logo pink: primary action, readable with white */
+  --color-accent-hover: #AC1459;
+  --color-on-accent: #FFFFFF;
+  --color-bg: #F6F5F8;             /* lightly tinted neutral */
+  --color-surface: #FFFFFF;
+  --color-border: #E8E2ED;
+  --color-border-strong: #D0C4DC;
+  --color-text: #2C2333;
+  --color-text-muted: #6C6075;
+  --color-placeholder: #776980;
+  --color-ink-tint: #F1EAF7;       /* initials circles, icon tiles */
+  --color-danger: #C2412D;
+  --color-band-bg: #FFF4CC; --color-band-border: #F2D675; --color-band-text: #5C4300;
+  /* status pigments (§7.1): strong / pill background / pill text */
+  --status-created: #7C8594;     --status-created-bg: #ECEEF1;     --status-created-text: #3E4652;
+  --status-confirmed: #2F5DA8;   --status-confirmed-bg: #E3EBF7;   --status-confirmed-text: #23467F;
+  --status-production: #C98A12;  --status-production-bg: #FBEFD6;  --status-production-text: #7A520A;
+  --status-transit: #5B4BB7;     --status-transit-bg: #ECE9F8;     --status-transit-text: #43358F;
+  --status-delivered: #1F7A63;   --status-delivered-bg: #DDF0EA;   --status-delivered-text: #155846;
+  --status-completed: #4E8A2E;   --status-completed-bg: #E5F0DC;   --status-completed-text: #355F1F;
+  --status-cancelled: #C2412D;   --status-cancelled-bg: #F8E3DF;   --status-cancelled-text: #8E2B1D;
+  --track-todo: #D5D9E0;
+  /* type: loaded with next/font/google (self-hosted at build time, free) */
+  --font-display: var(--font-display-face), "Bricolage Grotesque", system-ui, sans-serif;  /* headings, order IDs, numbers */
+  --font-body: var(--font-body-face), "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --text-xs: 12px; --text-sm: 14px; --text-base: 16px; --text-lg: 18px; --text-xl: 22px; --text-2xl: 28px;
+  --weight-regular: 400; --weight-medium: 500;
+  /* spacing (4 px scale) */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px;
+  /* shape */
+  --radius-sm: 12px; --radius: 18px; --radius-lg: 24px; --radius-pill: 999px;
+  /* layout */
+  --content-max: 1100px; --topbar-h: 56px; --summary-bar-h: 64px; --sidenav-w: 220px;
+  --tap-min: 44px;
+}
+/* Breakpoints (CSS variables can't be used in media queries): tablet ≥ 640px, desktop ≥ 1024px */
+
+:root { --space-12:48px; --space-16:64px; --text-hero:64px; --text-heading:36px; --color-white-soft:#FCFAFD; --color-ink-line:#8D69AB; --color-illustration:#E9DDF1; --color-muted-surface:#F3EFF6; }

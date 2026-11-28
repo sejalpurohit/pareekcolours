@@ -1,0 +1,12 @@
+import { afterEach,expect,test,vi } from 'vitest';
+import { api } from '@frontend/api-client/client';
+afterEach(()=>vi.unstubAllGlobals());
+test('API carries structured field errors to the form',async()=>{vi.stubGlobal('fetch',vi.fn().mockResolvedValue(new Response(JSON.stringify({error:{code:'invalid_input',message:'Fix it',fields:{email:'Required'}}}),{status:400})));await expect(api('/api/x')).rejects.toMatchObject({code:'invalid_input',status:400,fields:{email:'Required'}});});
+test('API supports empty successful responses without parsing JSON',async()=>{vi.stubGlobal('fetch',vi.fn().mockResolvedValue(new Response(null,{status:204})));await expect(api('/api/auth/logout',{method:'POST'})).resolves.toBeUndefined();});
+
+test('expired sessions navigate to login from async request code',async()=>{const assign=vi.fn();vi.stubGlobal('window',{location:{pathname:'/orders',assign}});vi.stubGlobal('fetch',vi.fn().mockResolvedValue(new Response(JSON.stringify({error:{code:'unauthorized',message:'Please log in to continue.'}}),{status:401})));await expect(api('/api/me')).rejects.toMatchObject({status:401});expect(assign).toHaveBeenCalledWith('/login');});
+
+
+test.each(['account_inactive','account_deleted'])('%s redirects a live session to login without hiding the account error',async code=>{const assign=vi.fn();vi.stubGlobal('window',{location:{pathname:'/orders',assign}});vi.stubGlobal('fetch',vi.fn().mockResolvedValue(new Response(JSON.stringify({error:{code,message:'Contact the admin.'}}),{status:403})));await expect(api('/api/me')).rejects.toMatchObject({code,status:403});expect(assign).toHaveBeenCalledWith('/login');});
+test('an ordinary permission error does not log out an active account',async()=>{const assign=vi.fn();vi.stubGlobal('window',{location:{pathname:'/orders',assign}});vi.stubGlobal('fetch',vi.fn().mockResolvedValue(new Response(JSON.stringify({error:{code:'forbidden',message:'Not allowed.'}}),{status:403})));await expect(api('/api/users')).rejects.toMatchObject({status:403});expect(assign).not.toHaveBeenCalled();});
+test('inactive login keeps its message on the login form',async()=>{const assign=vi.fn();vi.stubGlobal('window',{location:{pathname:'/login',assign}});vi.stubGlobal('fetch',vi.fn().mockResolvedValue(new Response(JSON.stringify({error:{code:'account_inactive',message:'Contact the admin.'}}),{status:403})));await expect(api('/api/auth/login',{method:'POST',body:'{}'})).rejects.toMatchObject({code:'account_inactive'});expect(assign).not.toHaveBeenCalled();});

@@ -1,0 +1,16 @@
+import { beforeEach, expect, test, vi } from 'vitest';
+import { z } from 'zod';
+vi.mock('@backend/auth/session', () => ({ loadSession: vi.fn() }));
+import { loadSession } from '@backend/auth/session';
+import { withApi } from '@backend/http/handler';
+import { AppError } from '@backend/http/errors';
+const call = (h: ReturnType<typeof withApi>, init: RequestInit = {}) => h(new Request('http://localhost:3000/api/x', { headers: { origin: 'http://localhost:3000' }, ...init }), { params: Promise.resolve({}) });
+const dealer = { db: {} as never, user: { id: 'u', email: 'd@x.in', fullName: 'D', role: 'dealer' as const, details: null } };
+beforeEach(() => { vi.stubEnv('APP_BASE_URL', 'http://localhost:3000'); vi.mocked(loadSession).mockResolvedValue(dealer); });
+test('unauthenticated users are refused', async () => { vi.mocked(loadSession).mockResolvedValue(null); expect((await call(withApi({ auth: 'user' }, async () => ({})))).status).toBe(401); });
+test('dealers are refused on admin endpoints', async () => { expect((await call(withApi({ auth: 'admin' }, async () => ({})))).status).toBe(403); });
+test.each(['https://evil.example', '', 'http://localhost:3000.evil.example'])('writes from %s are refused', async origin => { expect((await call(withApi({ auth: 'user' }, async () => ({})), { method: 'POST', headers: { origin } })).status).toBe(403); });
+test('validation fields are returned with a 400 response', async () => { const res = await call(withApi({ auth: 'user' }, async () => { z.object({ name: z.string() }).parse({}); })); expect(res.status).toBe(400); expect((await res.json()).error.fields).toHaveProperty('name'); });
+test('deleted account response is kept distinct', async () => { vi.mocked(loadSession).mockRejectedValue(new AppError('account_deleted', 403, 'This account has been deleted. Contact the admin.')); const res = await call(withApi({ auth: 'user' }, async () => ({}))); expect(res.status).toBe(403); expect((await res.json()).error.code).toBe('account_deleted'); });
+test('successful writes with no result return 204 and no-store', async () => { const res = await call(withApi({ auth: 'user' }, async () => {}), { method: 'POST' }); expect(res.status).toBe(204); expect(res.headers.get('cache-control')).toBe('no-store'); });
+test('unexpected errors do not leak secrets in a response', async () => { const log = vi.spyOn(console, 'error').mockImplementation(() => {}); const res = await call(withApi({ auth: 'user' }, async () => { throw new Error('sensitive-data'); })); expect(res.status).toBe(500); expect(await res.text()).not.toContain('sensitive-data'); log.mockRestore(); });

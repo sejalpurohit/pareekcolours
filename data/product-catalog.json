@@ -1,0 +1,1407 @@
+[
+  {
+    "id": "pareek-product-01",
+    "name": "Aluminum Paint",
+    "variants": [
+      {
+        "quality": "Aluminum Paint Premium",
+        "shades": [],
+        "packSizes": [
+          "200ml x20pc box",
+          "500ml x12pc box",
+          "1ltr x6pc box",
+          "4ltr x4pc box",
+          "20ltr Drum & Paste"
+        ]
+      },
+      {
+        "quality": "Aluminum Paint BQ",
+        "shades": [],
+        "packSizes": [
+          "200ml x20pc box",
+          "500ml x12pc box",
+          "1ltr x6pc box",
+          "4ltr x4pc box",
+          "20ltr Drum & Paste"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-02",
+    "name": "PAREEKCEM PLUS",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Super White",
+          "Aquamarine",
+          "Blush Pink",
+          "Dove Grey",
+          "Ivory",
+          "Light Buscuit",
+          "Lime",
+          "Mid Cream",
+          "New Apricot",
+          "New Peach",
+          "Pale Rose",
+          "Peach",
+          "Pl. Pink",
+          "Sand Dune",
+          "Sky Blue",
+          "SPL. Brick Red",
+          "SPL. Duck Egg",
+          "SPL. Green",
+          "SPL. Light Olive",
+          "SPL. New Golden Brown",
+          "SPL. Pale Blue",
+          "SPL. Rose",
+          "SPL. Taj Grey",
+          "Spring Green",
+          "Sweet Clover"
+        ],
+        "packSizes": [
+          "25kg Bag"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-03",
+    "name": "P.C.CEM",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Super White",
+          "Aquamarine",
+          "Blush Pink",
+          "Dove Grey",
+          "Ivory",
+          "Light Buscuit",
+          "Lime",
+          "Mid Cream",
+          "New Apricot",
+          "New Peach",
+          "Pale Rose",
+          "Peach",
+          "Pl. Pink",
+          "Sand Dune",
+          "Sky Blue",
+          "SPL. Brick Red",
+          "SPL. Duck Egg",
+          "SPL. Green",
+          "SPL. Light Olive",
+          "SPL. New Golden Brown",
+          "SPL. Pale Blue",
+          "SPL. Rose",
+          "SPL. Taj Grey",
+          "Spring Green",
+          "Sweet Clover"
+        ],
+        "packSizes": [
+          "25kg Bag"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-04",
+    "name": "Polycem Gypmix",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Super White",
+          "Aquamarine",
+          "Blush Pink",
+          "Dove Grey",
+          "Ivory",
+          "Light Buscuit",
+          "Lime",
+          "Mid Cream",
+          "New Apricot",
+          "New Peach",
+          "Pale Rose",
+          "Peach",
+          "Pl. Pink",
+          "Sand Dune",
+          "Sky Blue",
+          "SPL. Brick Red",
+          "SPL. Duck Egg",
+          "SPL. Green",
+          "SPL. Light Olive",
+          "SPL. New Golden Brown",
+          "SPL. Pale Blue",
+          "SPL. Taj Grey",
+          "Spring Green",
+          "Sweet Clover"
+        ],
+        "packSizes": [
+          "25kg Bag"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-05",
+    "name": "WHITENER",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Super White"
+        ],
+        "packSizes": [
+          "25kg Bag"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-06",
+    "name": "Deco Wall White [ECO DWC Gyp.]",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Super White"
+        ],
+        "packSizes": [
+          "25Kg Bag",
+          "50Kg Bag"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-07",
+    "name": "PARCON LATEX+ [SBR]",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "10Kgs",
+          "1kg X15pc",
+          "200Kgs",
+          "20Kgs",
+          "500grms X24pc",
+          "5kgs X4pc"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-08",
+    "name": "PARCON IWC+",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "10Kgs",
+          "1kg X15pc",
+          "200Kgs",
+          "20Kgs",
+          "500grms X24pc",
+          "5kgs X4pc"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-09",
+    "name": "DISTEMPER",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Aasmani",
+          "Aquamarine",
+          "Bahar",
+          "Butter Scotch",
+          "Electric Blue",
+          "Golden Age",
+          "Green Wood",
+          "Jaipuri",
+          "Jamuni",
+          "Kamal",
+          "Mayur",
+          "Merrie Pink",
+          "Pista",
+          "Romance",
+          "Sunrise",
+          "Super White",
+          "Suraj",
+          "Toran",
+          "Vasant"
+        ],
+        "packSizes": [
+          "1kg x20pc Box",
+          "1kg x20pc Bucket",
+          "5kg x4pc Box",
+          "10kg Bucket",
+          "20kg Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-10",
+    "name": "FLOOR PAINT COLOUR",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Black",
+          "Brilliant White",
+          "Forest Green",
+          "Geranium",
+          "Grey Tinge",
+          "G.Yellow",
+          "Ming Red",
+          "Oak Brown QC 1191",
+          "Peacock Blue",
+          "QC 0311",
+          "Signal Red",
+          "Terracotta"
+        ],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-11",
+    "name": "FLOOR PAINT MT BASE",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "FP BASE 3%",
+          "FP BASE N"
+        ],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-12",
+    "name": "Emul GLAMOUR COLOUR",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Bone White",
+          "Barley",
+          "Brown Stone",
+          "Talc",
+          "Burnt Yellowstone",
+          "Tropical Tan",
+          "Cold Coffee",
+          "Apricot",
+          "Copper Leaf",
+          "Spice",
+          "Light Biscuit",
+          "Old Brick",
+          "Sand Stone",
+          "Twilight Hush",
+          "Brandy",
+          "Marigold",
+          "Pasquant Pink",
+          "Young Wine",
+          "Bali Blue",
+          "Merry Pink",
+          "Violet Range",
+          "Morning Frost",
+          "Amur Lilac",
+          "Tempest Violet",
+          "Summer Sky",
+          "Lingering Brew",
+          "Plum Dandy",
+          "Electric Blue",
+          "Pale Pink",
+          "Blue Horizon",
+          "Soothing Sapphire",
+          "Always Adele",
+          "Alliance",
+          "Revel",
+          "Sporty Yellow",
+          "Sultry",
+          "Maroon",
+          "Mid Cream",
+          "Green Gold",
+          "Wedge Wood",
+          "Paddy Field",
+          "Mehandi",
+          "Steel",
+          "Pista",
+          "Dark Green",
+          "Steel Grey",
+          "Jolly Holly",
+          "Terracotta",
+          "Aluminium",
+          "Sea Green",
+          "Signal Red",
+          "Stone Path",
+          "Lemon Suffel",
+          "Autum Vally",
+          "Antique White",
+          "Orange Vision",
+          "Sunrise",
+          "New Ivory",
+          "Mango Shake",
+          "Morning Dream",
+          "Enlighten",
+          "Wine Red",
+          "Old Lace",
+          "Fossil",
+          "SPECIAL COLOUR"
+        ],
+        "packSizes": [
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-13",
+    "name": "Emul GLAMOUR MT BASE",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "GLAM BASE 1",
+          "GLAM BASE 2",
+          "GLAM BASE 3",
+          "GLAM BASE 4 YELLOW OX.",
+          "GLAM BASE 5 RED OX.",
+          "GLAM BASE 6 VIB YELLOW"
+        ],
+        "packSizes": [
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-14",
+    "name": "Emul PX GOLD COLOUR",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Bone White",
+          "Barley",
+          "Brown Stone",
+          "Talc",
+          "Burnt Yellowstone",
+          "Tropical Tan",
+          "Cold Coffee",
+          "Apricot",
+          "Copper Leaf",
+          "Spice",
+          "Light Biscuit",
+          "Old Brick",
+          "Sand Stone",
+          "Twilight Hush",
+          "Brandy",
+          "Marigold",
+          "Pasquant Pink",
+          "Young Wine",
+          "Bali Blue",
+          "Merry Pink",
+          "Violet Range",
+          "Morning Frost",
+          "Amur Lilac",
+          "Tempest Violet",
+          "Summer Sky",
+          "Lingering Brew",
+          "Plum Dandy",
+          "Electric Blue",
+          "Pale Pink",
+          "Blue Horizon",
+          "Soothing Sapphire",
+          "Always Adele",
+          "Alliance",
+          "Revel",
+          "Sporty Yellow",
+          "Sultry",
+          "Maroon",
+          "Mid Cream",
+          "Green Gold",
+          "Wedge Wood",
+          "Paddy Field",
+          "Mehandi",
+          "Steel",
+          "Pista",
+          "Dark Green",
+          "Steel Grey",
+          "Jolly Holly",
+          "Terracotta",
+          "Aluminium",
+          "Sea Green",
+          "Signal Red",
+          "Stone Path",
+          "Lemon Suffel",
+          "Autum Vally",
+          "Antique White",
+          "Orange Vision",
+          "Sunrise",
+          "New Ivory",
+          "Mango Shake",
+          "Morning Dream",
+          "Enlighten",
+          "Wine Red",
+          "Old Lace",
+          "Fossil",
+          "SPECIAL COLOUR"
+        ],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-15",
+    "name": "Emul PX GOLD MT BASE",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "PXG BASE 1",
+          "PXG BASE 2",
+          "PXG BASE 3",
+          "PXG BASE 4 YELLOW OX.",
+          "PXG BASE 5 RED OX.",
+          "PXG BASE 6 VIB YELLOW"
+        ],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-16",
+    "name": "Emul PARE-X COLOUR",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Bone White",
+          "Barley",
+          "Brown Stone",
+          "Talc",
+          "Burnt Yellowstone",
+          "Tropical Tan",
+          "Cold Coffee",
+          "Apricot",
+          "Copper Leaf",
+          "Spice",
+          "Light Biscuit",
+          "Old Brick",
+          "Sand Stone",
+          "Twilight Hush",
+          "Brandy",
+          "Marigold",
+          "Pasquant Pink",
+          "Young Wine",
+          "Bali Blue",
+          "Merry Pink",
+          "Violet Range",
+          "Morning Frost",
+          "Amur Lilac",
+          "Tempest Violet",
+          "Summer Sky",
+          "Lingering Brew",
+          "Plum Dandy",
+          "Electric Blue",
+          "Pale Pink",
+          "Blue Horizon",
+          "Soothing Sapphire",
+          "Always Adele",
+          "Alliance",
+          "Revel",
+          "Sporty Yellow",
+          "Sultry",
+          "Maroon",
+          "Mid Cream",
+          "Green Gold",
+          "Wedge Wood",
+          "Paddy Field",
+          "Mehandi",
+          "Steel",
+          "Pista",
+          "Dark Green",
+          "Steel Grey",
+          "Jolly Holly",
+          "Terracotta",
+          "Aluminium",
+          "Sea Green",
+          "Signal Red",
+          "Stone Path",
+          "Lemon Suffel",
+          "Autum Vally",
+          "Antique White",
+          "Orange Vision",
+          "Sunrise",
+          "New Ivory",
+          "Mango Shake",
+          "Morning Dream",
+          "Enlighten",
+          "Wine Red",
+          "Old Lace",
+          "Fossil",
+          "SPECIAL COLOUR"
+        ],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-17",
+    "name": "Emul PARE-X MT BASE",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "PAR BASE 1",
+          "PAR BASE 2",
+          "PAR BASE 3",
+          "PAR BASE 4 YELLOW OX.",
+          "PAR BASE 5 RED OX.",
+          "PAR BASE 6 VIB YELLOW"
+        ],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-18",
+    "name": "Emu Lux REGALE SHYNE",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Bone White",
+          "Barley",
+          "Brown Stone",
+          "Talc",
+          "Burnt Yellowstone",
+          "Tropical Tan",
+          "Cold Coffee",
+          "Apricot",
+          "Copper Leaf",
+          "Spice",
+          "Light Biscuit",
+          "Old Brick",
+          "Sand Stone",
+          "Twilight Hush",
+          "Brandy",
+          "Marigold",
+          "Pasquant Pink",
+          "Young Wine",
+          "Bali Blue",
+          "Merry Pink",
+          "Violet Range",
+          "Morning Frost",
+          "Amur Lilac",
+          "Tempest Violet",
+          "Summer Sky",
+          "Lingering Brew",
+          "Plum Dandy",
+          "Electric Blue",
+          "Pale Pink",
+          "Blue Horizon",
+          "Soothing Sapphire",
+          "Always Adele",
+          "Alliance",
+          "Revel",
+          "Sporty Yellow",
+          "Sultry",
+          "Maroon",
+          "Mid Cream",
+          "Green Gold",
+          "Wedge Wood",
+          "Paddy Field",
+          "Mehandi",
+          "Steel",
+          "Pista",
+          "Dark Green",
+          "Steel Grey",
+          "Jolly Holly",
+          "Terracotta",
+          "Aluminium",
+          "Sea Green",
+          "Signal Red",
+          "Stone Path",
+          "Lemon Suffel",
+          "Autum Vally",
+          "Antique White",
+          "Orange Vision",
+          "Sunrise",
+          "New Ivory",
+          "Mango Shake",
+          "Morning Dream",
+          "Enlighten",
+          "Wine Red",
+          "Old Lace",
+          "Fossil",
+          "SPECIAL COLOUR"
+        ],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-19",
+    "name": "Emul Lux REGAL SHYNE MT BASE",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "RSB BASE 1",
+          "RSB BASE 2",
+          "RSB BASE 3",
+          "RSB BASE 4 RED OX.",
+          "RSB BASE 5 VIB YELLOW"
+        ],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-20",
+    "name": "Anti Fungal Bio Wash",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-21",
+    "name": "CLEAR COAT LAMINATION",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-22",
+    "name": "HEAT PROOF THERMAL PAINT",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-23",
+    "name": "METALLIC PAINT [Water Base]",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "GOLD",
+          "SILVER"
+        ],
+        "packSizes": [
+          "100ml x12pc Box",
+          "200ml x12pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-24",
+    "name": "Synthetic Enamel",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Off White",
+          "Milky White",
+          "H.M. Shell White",
+          "Royal Ivory",
+          "Pale Cream",
+          "Dawn",
+          "Lemon Yellow",
+          "Golden Yellow",
+          "Pale Rose",
+          "Deep Orange",
+          "Jaipuri Pink",
+          "Signal Red",
+          "P.O.Red",
+          "Magenta",
+          "Eicher Brown",
+          "Golden Brown",
+          "Wild Lilac",
+          "Wild Purple",
+          "Sky Blue",
+          "Satin Blue",
+          "Tata Blue",
+          "Oxford Blue",
+          "Deep Violet",
+          "Phiroza",
+          "Mint Green",
+          "C.N.G. Green",
+          "Jade Green",
+          "Water Green",
+          "Bus Green",
+          "Pista",
+          "Aquamarine",
+          "Smoke Grey",
+          "Tata Grey"
+        ],
+        "packSizes": [
+          "100ml x12pc Box",
+          "200ml x12pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-25",
+    "name": "PU QUICK DRY ENAMEL",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Off White",
+          "Milky White",
+          "Royal Ivory",
+          "Pale Cream",
+          "Lemon Yellow",
+          "Golden Yellow",
+          "Pale Rose",
+          "Deep Orange",
+          "Jaipuri Pink",
+          "Signal Red",
+          "P.O.Red",
+          "Magenta",
+          "Golden Brown",
+          "Wild Lilac",
+          "Wild Purple",
+          "Sky Blue",
+          "Tata Blue",
+          "Oxford Blue",
+          "Deep Violet",
+          "Phiroza",
+          "Mint Green",
+          "Bus Green",
+          "Pista",
+          "Aquamarine",
+          "Smoke Grey",
+          "Tata Grey"
+        ],
+        "packSizes": [
+          "100ml x12pc Box",
+          "200ml x12pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-26",
+    "name": "METALLIC [Oil Base]",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Metallic Imperial Gold"
+        ],
+        "packSizes": [
+          "200ml x12pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-27",
+    "name": "FURNITURE ENAMEL",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Light Grey",
+          "Nickel Grey",
+          "Foam Grey",
+          "Steel Grey",
+          "Raw Silk",
+          "Mushroom",
+          "Light ADM Grey",
+          "Azure Blue",
+          "Turquoise Blue",
+          "Sunshine Green",
+          "Chocolate",
+          "Magenta"
+        ],
+        "packSizes": [
+          "20ltr Drum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-28",
+    "name": "BLACK JAPAN",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "200ml x12pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-29",
+    "name": "RED OXIDE METAL PRIMER",
+    "variants": [
+      {
+        "quality": "Premium",
+        "shades": [],
+        "packSizes": [
+          "200ml x20pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      },
+      {
+        "quality": "Rallies",
+        "shades": [],
+        "packSizes": [
+          "200ml x20pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-30",
+    "name": "BLUE PRIMER",
+    "variants": [
+      {
+        "quality": "Premium",
+        "shades": [],
+        "packSizes": [
+          "200ml x20pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      },
+      {
+        "quality": "Rallies",
+        "shades": [],
+        "packSizes": [
+          "200ml x20pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-31",
+    "name": "WHITE / WOOD PRIMER",
+    "variants": [
+      {
+        "quality": "Premium",
+        "shades": [],
+        "packSizes": [
+          "200ml x20pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      },
+      {
+        "quality": "Rallies",
+        "shades": [],
+        "packSizes": [
+          "200ml x20pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-32",
+    "name": "YELLOW PRIMER",
+    "variants": [
+      {
+        "quality": "Premium",
+        "shades": [],
+        "packSizes": [
+          "200ml x20pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      },
+      {
+        "quality": "Rallies",
+        "shades": [],
+        "packSizes": [
+          "200ml x20pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-33",
+    "name": "ZINCROME PRIMER",
+    "variants": [
+      {
+        "quality": "Premium",
+        "shades": [],
+        "packSizes": [
+          "200ml x20pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-34",
+    "name": "P.S. GREY PRIMER",
+    "variants": [
+      {
+        "quality": "Premium",
+        "shades": [],
+        "packSizes": [
+          "200ml x20pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      },
+      {
+        "quality": "Rallies",
+        "shades": [],
+        "packSizes": [
+          "200ml x20pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-35",
+    "name": "RED LEAD PRIMER",
+    "variants": [
+      {
+        "quality": "Premium",
+        "shades": [],
+        "packSizes": [
+          "200ml x20pc Box",
+          "500ml x12pc Box",
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "20ltr Drum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-36",
+    "name": "NC THINNER",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "200ltr Barrel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-37",
+    "name": "TARPIN",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "20ltr Drum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-38",
+    "name": "TILES ADHESIVE",
+    "variants": [
+      {
+        "quality": "Easy Fix V4",
+        "shades": [],
+        "packSizes": [
+          "20kg Bag",
+          "25kg Bag"
+        ]
+      },
+      {
+        "quality": "Easy Fix V7",
+        "shades": [],
+        "packSizes": [
+          "20kg Bag",
+          "25kg Bag"
+        ]
+      },
+      {
+        "quality": "Easy Fix V8",
+        "shades": [],
+        "packSizes": [
+          "20kg Bag",
+          "25kg Bag"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-39",
+    "name": "TILES GROUTS",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Choco Brown",
+          "Dark Blue",
+          "Grey",
+          "Ivory",
+          "Jet Black",
+          "Light Brown",
+          "Super White",
+          "Terracotta"
+        ],
+        "packSizes": [
+          "1kg Pouch x25pc Bag",
+          "25kg Bag Loose"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-40",
+    "name": "PASTE PUTTY",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "1kg x6pc box",
+          "5kg x4pc Box",
+          "10kg Bucket",
+          "20kg Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-41",
+    "name": "Wall Putty Gyp. Mix.",
+    "variants": [
+      {
+        "quality": "Pareek Grade",
+        "shades": [],
+        "packSizes": [
+          "20kg Bag",
+          "40Kg Bag"
+        ]
+      },
+      {
+        "quality": "P.C. Grade",
+        "shades": [],
+        "packSizes": [
+          "20kg Bag",
+          "40Kg Bag"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-42",
+    "name": "Plaster Coat Gyp. Mix.",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "40Kg Bag"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-43",
+    "name": "BASE COAT PRIMER [BCP]",
+    "variants": [
+      {
+        "quality": "PRIMER",
+        "shades": [
+          "PRIMER"
+        ],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      },
+      {
+        "quality": "COLOUR",
+        "shades": [
+          "Aquamarine",
+          "Bright Pink",
+          "Bright White",
+          "Bright Yellow",
+          "Electric Blue",
+          "Jamuni",
+          "Lemon Suffle",
+          "Megenta",
+          "Orange",
+          "Pista",
+          "Signal Red",
+          "Special Rose",
+          "Sunrise",
+          "Teracotta"
+        ],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-44",
+    "name": "PRIME SH. PREMIUM [Damp Proof]",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [
+          "Violet"
+        ],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-45",
+    "name": "PRIME SH. PLUS [Damp Proof]",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-46",
+    "name": "PRIME SH. SPL [Damp Proof]",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-47",
+    "name": "WBC Exterior Primer Premium",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-48",
+    "name": "WBC Interior Primer Premium",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-49",
+    "name": "WBC Exterior Primer SPL",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pareek-product-50",
+    "name": "WBC Interior Primer SPL",
+    "variants": [
+      {
+        "quality": null,
+        "shades": [],
+        "packSizes": [
+          "1ltr x6pc Box",
+          "4ltr x4pc Box",
+          "10ltr Bucket",
+          "20ltr Bucket"
+        ]
+      }
+    ]
+  }
+]

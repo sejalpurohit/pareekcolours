@@ -1,0 +1,44 @@
+import "server-only";
+import type { Role, OrderStatus, DeliveryType, CatalogType, WhatsAppMode, WhatsAppStatus } from "@shared/types";
+export type Json = string | number | boolean | null | { [key: string]: Json | undefined } | Json[];
+export type UserRow = { id: string; email: string; full_name: string; role: Role; details: string | null; deleted_at: string | null; push_devices: Json; notifications_seen_at: string; created_at: string; company_name: string | null; gst_number: string | null; mobile_number: string | null; address: Json | null; employee_code: string | null; joining_date: string | null; is_active: boolean };
+export type TransportRow = { id: string; name: string; contact_person: string | null; phone: string | null; is_active: boolean; created_at: string; deleted_at: string | null };
+export type CatalogRow = { id: string; type: CatalogType; name: string; sort_order: number; deleted_at: string | null; created_at: string; variants: Json | null };
+export type OrderRow = { order_id: string; placed_by: string; status: OrderStatus; created_at: string; delivery_type: DeliveryType; delivery_address: Json | null; transport_id: string | null; transport_name: string | null; remark: string | null; status_changed_at: string | null; status_changed_by: string | null; whatsapp_status: WhatsAppStatus; whatsapp_message_id: string | null; whatsapp_error: string | null; whatsapp_attempted_at: string | null };
+export type OrderItemRow = { id: string; order_id: string; product: string; quality: string | null; shade: string | null; pack_size: string; quantity: number; position: number };
+export type SettingsRow = { id: boolean; whatsapp_mode: WhatsAppMode; admin_whatsapp_number: string | null; admin_opted_in_at: string | null; last_admin_hi_at: string | null; free_messages_month: string | null; free_messages_count: number };
+type Table<R, I, Relationships = []> = { Row: R; Insert: I; Update: Partial<R>; Relationships: Relationships };
+export type Database = { public: {
+  Tables: {
+    users: Table<UserRow, Pick<UserRow, "id" | "email" | "full_name" | "role"> & Partial<UserRow>>;
+    salesperson_dealers: Table<{ salesperson_id: string; dealer_id: string; created_at: string }, { salesperson_id: string; dealer_id: string; created_at?: string }>;
+    transports: Table<TransportRow, Pick<TransportRow, "name"> & Partial<TransportRow>>;
+    catalog: Table<CatalogRow, Pick<CatalogRow, "type" | "name"> & Partial<CatalogRow>>;
+    orders: Table<OrderRow, Pick<OrderRow, "order_id" | "placed_by" | "delivery_type"> & Partial<OrderRow>>;
+    order_items: Table<OrderItemRow, Pick<OrderItemRow, "order_id" | "product" | "shade" | "pack_size" | "quantity" | "position"> & Partial<OrderItemRow>, [{ foreignKeyName: "order_items_order_id_fkey"; columns: ["order_id"]; isOneToOne: false; referencedRelation: "orders"; referencedColumns: ["order_id"] }]>;
+    settings: Table<SettingsRow, Partial<SettingsRow>>;
+  };
+  Views: Record<string, never>;
+  Functions: {
+    save_managed_user: { Args: { p_user_id: string; p_profile: Json; p_dealer_ids?: string[] | null }; Returns: UserRow };
+    notification_time: { Args: Record<PropertyKey, never>; Returns: string };
+    mark_notifications_seen: { Args: { p_user_id: string; p_at?: string }; Returns: undefined };
+    soft_delete_admin: { Args: { p_user_id: string }; Returns: undefined };
+    claim_whatsapp_orders: { Args: { p_order_ids: string[]; p_now: string; p_claim_id: string }; Returns: Json };
+    update_push_device: { Args: { p_user_id: string; p_endpoint: string; p_device?: Json }; Returns: undefined };
+    record_admin_hi: { Args: { p_at: string; p_number: string }; Returns: undefined };
+    create_order: { Args: { p_delivery_type: DeliveryType; p_remark: string; p_items: Json; p_delivery_address: Json; p_transport_id: string | null }; Returns: string };
+    valid_delivery_address: { Args: { p_address: Json }; Returns: boolean };
+    normalize_product_variants: { Args: { p_variants: Json | null }; Returns: Json | null };
+    save_catalog_product: { Args: { p_product_id: string | null; p_name: string; p_variants: Json | null }; Returns: string };
+    production_data: { Args: { p_product?: string | null; p_quality?: string | null; p_no_quality?: boolean; p_statuses?: OrderStatus[]; p_from?: string | null; p_to_exclusive?: string | null; p_search?: string | null }; Returns: Json };
+    order_product_qualities: { Args: { p_product: string }; Returns: (string | null)[] };
+    order_product_names: { Args: Record<PropertyKey, never>; Returns: string[] };
+    order_status_counts: { Args: Record<PropertyKey, never>; Returns: { status: OrderStatus; count: number }[] };
+    order_transport_options: { Args: Record<PropertyKey, never>; Returns: Json };
+    is_active_user: { Args: Record<PropertyKey, never>; Returns: boolean };
+    is_admin: { Args: Record<PropertyKey, never>; Returns: boolean };
+  };
+  Enums: { user_role: Role; order_status: OrderStatus; delivery_type: DeliveryType; catalog_type: CatalogType; whatsapp_mode: WhatsAppMode; whatsapp_status: WhatsAppStatus };
+  CompositeTypes: Record<string, never>;
+} };
